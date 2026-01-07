@@ -1,0 +1,118 @@
+.headline{
+    padding-top: 3vw;
+    padding-bottom: 5px;
+    color: rgb(166, 161, 154);
+    letter-spacing: 0.5vw;
+    font-size: 4vw;
+    text-align: center;
+    font-family: 'Times New Roman', Times, serif;
+    
+    
+}
+.headline:hover{
+    color: brown;
+}
+.subhead{
+    color: rgb(166, 161, 154);
+    font-size: 110%;
+    letter-spacing: 5px;
+    text-align: center;
+    font-family: monospace;
+    padding-bottom: 3vw;
+}
+
+.dropdown-menu{ 
+    background-color: rgb(27, 26, 26);
+    text-align: center; 
+}
+.dropdown-item{
+    color:  white;
+    background-color: rgb(27, 26, 26);
+    }
+.dropdown-item:hover{
+    color: brown;
+    background-color: rgb(27, 26, 26);
+    
+}
+#navlink:hover{
+    color: brown;
+    
+}
+#navbarDropdown:hover{
+    color: brown;
+}
+#navlink{
+   padding-right: 2vw;
+   color: white;
+}
+#navbarDropdown{
+    padding-right: 2vw;
+    color: white;
+}
+
+#Collections{
+    padding-top: 8vw;
+    font-family:'Times New Roman', Times, serif ;
+    text-align: center;
+    color: white;
+    
+}
+
+.para{
+    font-size: 23px;
+    text-align: center;
+    padding-top: 20vh;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-weight: 700;
+    color: gray;
+    padding-bottom: 5vh;
+}
+.row{
+        justify-content: center;
+        padding-top: 10vw;
+        word-spacing: 8vw;
+   }
+#rounded{
+    text-decoration: none;
+}
+.fa-brands{
+    font-size: 2rem;
+    padding: 6px;
+    width: em;
+    text-align: center;
+    color: white;
+    margin: 4vw;
+    border-radius: 50%;
+
+}
+.fa-youtube{
+    background-color: rgb(245, 9, 9);
+    font-size: 22px;
+}
+.fa-facebook{
+    background-color: rgb(39, 39, 196);
+    font-size: 22px;
+}
+.fa-instagram{
+    background-color:rgb(48, 45, 45);
+    font-size: 22px;
+}
+.fa-linkedin{
+    background-color: rgba(9, 181, 238, 0.456);
+    font-size: 22px;
+}
+.bottem{
+    text-align: center;
+    color: grey;
+    padding-top: 6vh;
+}
+
+
+   
+
+   
+    
+
+
+
+
